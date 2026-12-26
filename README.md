@@ -1,16 +1,21 @@
-## Hi there 👋
+# AnyCherry
 
-<!--
-**anycherry/anycherry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent multilingual digital publishing and research platform operating across Latin America and Europe.
 
-Here are some ideas to get you started:
+Our editorial team produces structured technical guides on regional payment infrastructure (SPEI, Webpay, CBU/CVU, Yape, SEPA), digital identity verification (KYC) workflows, consumer transparency, and interactive HTML5 browser software analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Every guide published on AnyCherry follows a documented editorial methodology focused on factual accuracy, native regional terminology, and plain-language explanations without marketing hype.
+
+## Official Links
+
+- **Website:** [anycherry.com](https://anycherry.com)
+- **Editorial Methodology:** [anycherry.com/world/methodology](https://anycherry.com/world/methodology)
+- **LinkedIn:** [linkedin.com/company/anycherry](https://www.linkedin.com/company/anycherry/)
+- **X (Twitter):** [@anycherrymedia](https://x.com/anycherrymedia)
+- **Bluesky:** [@anycherrymedia.bsky.social](https://bsky.app/profile/anycherrymedia.bsky.social)
+- **YouTube:** [@AnyCherrymedia](https://www.youtube.com/@AnyCherrymedia)
+- **Linktree:** [linktr.ee/anycherry](https://linktr.ee/anycherry)
+
+## Contact
+
+- **Editorial inquiries:** editorial@anycherry.com
