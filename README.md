@@ -14,7 +14,6 @@ Every guide published on AnyCherry follows a documented editorial methodology fo
 - **X (Twitter):** [@anycherrymedia](https://x.com/anycherrymedia)
 - **Bluesky:** [@anycherrymedia.bsky.social](https://bsky.app/profile/anycherrymedia.bsky.social)
 - **YouTube:** [@AnyCherrymedia](https://www.youtube.com/@AnyCherrymedia)
-- **Linktree:** [linktr.ee/anycherry](https://linktr.ee/anycherry)
 
 ## Contact
 
